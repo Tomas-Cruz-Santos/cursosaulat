@@ -1,0 +1,13 @@
+{% extendsa 'cursos/base.html'}
+
+{% block main %}
+
+    <form action ="{% url}">
+
+        {% csrf_token %}
+        {{ from.as_p}}
+        
+
+    </form>
+
+{% endblock %}
